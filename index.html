@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nama Anda — Portofolio</title>
+  <meta name="description" content="Portofolio Nama Anda: profil, pendidikan, karya, keahlian, dan sertifikat.">
+
+  <!-- Font dari Google Fonts (butuh internet). Kalau offline, font cadangan otomatis dipakai. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== NAVIGASI ===================== -->
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__logo" href="#beranda">RADEN</a>
+
+      <!-- Menu mobile (tanpa JavaScript) -->
+      <input type="checkbox" id="menu-toggle" class="nav__check" aria-label="Buka menu">
+      <label for="menu-toggle" class="nav__burger" aria-hidden="true"><span></span></label>
+
+      <nav class="nav__links" aria-label="Menu utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#karya">Karya</a>
+        <a href="#sertifikat">Sertifikat</a>
+        <a href="#kontak" class="nav__cta">Hubungi saya</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== BERANDA / HERO ===================== -->
+    <section class="hero" id="beranda">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="hero__hi">Halo, saya</p>
+          <h1>RADEN MUHAMAD FATHAN FADILAH</h1>
+          <p class="hero__role">Web Developer &amp; Desainer UI</p>
+          <p class="hero__lead">
+           Kreator digital berspesialisasi dalam UI/UX, Web Development, dan Desain Grafis. Menggabungkan kepekaan estetika dan keahlian teknis untuk membangun produk digital yang menarik dan nyaman digunakan.
+           Memiliki kepribadian yang komunikatif, teliti pada detail, serta senang berkolaborasi dalam tim dan mempelajari hal-hal baru di dunia teknologi.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--sun" href="#karya">Lihat karya saya</a>
+            <a class="btn btn--line" href="cv-radenmuhamad.pdf" download>Unduh CV</a>
+          </div>
+        </div>
+
+        <div class="hero__photo">
+          <div class="foto">
+            <!-- GANTI: taruh foto Anda di folder "gambar" lalu ubah src menjadi "gambar/foto-saya.jpg" -->
+            <img src="gambar/fatan.jpg"
+                 alt="Foto Nama Anda" width="400" height="500">
+      
+      </div>
+    </section>
+
+    <!-- Pita keahlian berjalan (satu-satunya animasi otomatis di halaman) -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>HTML &amp; CSS</span><span>Desain UI</span><span>Komunikasi</span><span>Manajemen Waktu</span><span>Riset Pengguna</span><span>Microsoft Office</span><span>Kerja Tim</span><span>Problem Solving</span>
+        <span>HTML &amp; CSS</span><span>Desain UI</span><span>Komunikasi</span><span>Manajemen Waktu</span><span>Riset Pengguna</span><span>Microsoft Office</span><span>Kerja Tim</span><span>Problem Solving</span>
+      </div>
+    </div>
+
+    <!-- ===================== TENTANG SAYA ===================== -->
+    <section class="section" id="tentang">
+      <div class="wrap about">
+        <div class="about__head">
+          <h2>Tentang saya</h2>
+        </div>
+
+        <div class="about__body">
+          <p class="about__lead">
+            Saya lulusan sma prestasi prima jurusan ipa.
+          </p>
+          <p>
+            Saya seorang yang memiliki motivasi tinggi untuk terus belajar dan mengembangkan kompetensi diri. 
+            Saya memiliki kemampuan beradaptasi, berkomunikasi, serta bekerja secara disiplin dan bertanggung jawab.
+            Saat ini, saya berfokus pada pengembangan keterampilan dan pengetahuan yang relevan untuk mempersiapkan diri memasuki dunia kerja.
+            Saya siap menghadapi tantangan baru, memperoleh pengalaman profesional, dan memberikan kontribusi positif bagi perusahaan.
+          </p>
+          <p>
+            Di luar pekerjaan, saya suka berolahraga, membaca buku, dan menggambar. Hal-hal itu membantu saya
+            tetap kreatif dan tidak cepat jenuh.
+          </p>
+
+          <dl class="facts">
+            <div><dt>Lokasi</dt><dd>Jakarta, Indonesia</dd></div>
+            <div><dt>Pengalaman</dt><dd>Teknisi, Sales</dd></div>
+            <div><dt>Bahasa</dt><dd>Indonesia, Inggris</dd></div>
+            <div><dt>Status</dt><dd>Siap bekerja / magang</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PENDIDIKAN ===================== -->
+    <section class="section section--tint" id="pendidikan">
+      <div class="wrap">
+        <h2>Pendidikan</h2>
+
+        <ol class="timeline">
+          <li class="timeline__item timeline__item--now">
+            <span class="timeline__badge">Pendidikan terakhir</span>
+            <h3>SMA / JURUSAN IPA</h3>
+            <p class="timeline__place">PRESTASI PRIMA</p>
+            <p class="timeline__year">2023 – 2026</p>
+            <p>Fokus pada pengembangan diri dan nilai di mata pelajaran.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== KEAHLIAN ===================== -->
+    <section class="section" id="keahlian">
+      <div class="wrap">
+        <h2>Keahlian</h2>
+        <p class="section__intro">
+          Berikut hal-hal yang saya kuasai, dari yang paling sering saya pakai sampai yang masih saya pelajari.
+        </p>
+
+        <div class="skills">
+
+          <!-- Kemampuan teknis: bar level -->
+          <div class="skills__block">
+            <h3>Kemampuan teknis</h3>
+            <ul class="bars">
+              <li>
+                <div class="bars__row"><span>HTML &amp; CSS</span><b>85%</b></div>
+                <div class="bar" role="img" aria-label="HTML dan CSS 85 persen"><span style="--lv:85%"></span></div>
+              </li>
+              <li>
+                <div class="bars__row"><span>Desain UI / Figma</span><b>85%</b></div>
+                <div class="bar" role="img" aria-label="Desain UI 85 persen"><span style="--lv:85%"></span></div>
+              </li>
+              <li>
+                <div class="bars__row"><span>Bahasa C &amp; Python</span><b>75%</b></div>
+                <div class="bar" role="img" aria-label="Bahasa C dan Python 75 persen"><span style="--lv:75%"></span></div>
+              </li>
+              <li>
+                <div class="bars__row"><span>Microsoft Office &amp; Google Workspace</span><b>85%</b></div>
+                <div class="bar" role="img" aria-label="Office 85 persen"><span style="--lv:85%"></span></div>
+              </li>
+              <li>
+                <div class="bars__row"><span>Adobe Illustrator &amp; Canva </span><b>85%</b></div>
+                <div class="bar" role="img" aria-label="Adobe Illustrator 85 persen"><span style="--lv:85%"></span></div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Alat yang dipakai -->
+          <div class="skills__block">
+            <h3>Alat yang saya pakai</h3>
+            <ul class="chips">
+              <li>VS Code</li>
+              <li>Figma</li>
+              <li>Canva</li>
+              <li>MIT APP INVENTOR </li>
+              <li>Photoshop</li>
+              <li>Excel</li>
+              <li>Adobe Illustrator</li>
+              <li>Git &amp; GitHub</li>
+               <li>Affinity</li>
+            </ul>
+
+            <h3 class="skills__sub">Bahasa</h3>
+            <ul class="langs">
+              <li><span>Indonesia</span><em>Penutur asli</em></li>
+              <li><span>Inggris</span><em>Menengah</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bidang yang bisa dikerjakan -->
+        <h3 class="skills__title">Yang bisa saya kerjakan</h3>
+        <div class="can">
+          <article class="can__item can__item--a">
+            <h4>Membuat website</h4>
+            <p>Website profil, toko online sederhana, atau landing page yang responsif di HP maupun laptop.</p>
+          </article>
+          <article class="can__item can__item--b">
+            <h4>Mendesain tampilan</h4>
+            <p>Rancangan aplikasi dan poster dengan warna, huruf, dan tata letak yang konsisten.</p>
+          </article>
+          <article class="can__item can__item--c">
+            <h4>Mengolah data</h4>
+            <p>Merapikan data di spreadsheet, membuat laporan, dan menyajikannya dalam grafik yang jelas.</p>
+          </article>
+          <article class="can__item can__item--d">
+            <h4>Presentasi &amp; dokumentasi</h4>
+            <p>Menyusun materi presentasi dan dokumen yang mudah dipahami orang awam.</p>
+          </article>
+        </div>
+
+        <!-- Soft skill -->
+        <h3 class="skills__title">Cara saya bekerja</h3>
+        <ul class="soft">
+          <li><strong>Komunikasi jelas.</strong> Saya menyampaikan progres dan kendala sejak awal.</li>
+          <li><strong>Kerja tim.</strong> Terbiasa berbagi tugas dan menerima masukan.</li>
+          <li><strong>Tepat waktu.</strong> Saya memecah pekerjaan besar menjadi langkah kecil dengan tenggat.</li>
+          <li><strong>Cepat belajar.</strong> Saya senang mencoba alat dan teknik baru.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== KARYA ===================== -->
+    <section class="section section--tint" id="karya">
+      <div class="wrap">
+        <h2>Karya</h2>
+        <p class="section__intro">Beberapa proyek yang pernah saya kerjakan.</p>
+
+        <div class="works">
+
+          <article class="work work--big">
+            <!-- GANTI: hapus div.work__thumb lalu pakai <img src="gambar/proyek-1.jpg" alt="Deskripsi proyek"> -->
+            <img src="gambar/cover.jpg" alt="Deskripsi proyek">
+            <div class="work__info">
+              <h3>E-book</h3>
+              <p>Book Digital tentang kisah percintaan.</p>
+              <ul class="tags"><li>Canva</li><li>Flip-book</li><li>AI</li><li>Photoshop</li></ul>
+              <a class="link" href="#">Lihat proyek</a>
+            </div>
+          </article>
+
+          <article class="work">
+            <img src="gambar/figma.jpg" alt="Deskripsi proyek">
+            <div class="work__info">
+              <h3>Desain Aplikasi Mobile Spotify</h3>
+              <p>Rancangan aplikasi musik mobile untuk meningkatkan pengalaman pengguna.</p>
+              <ul class="tags"><li>Figma</li><li>UI/UX</li></ul>
+              <a class="link" href="https://www.figma.com/proto/8xy3sj7g1oCZ7N22pLUawc/Untitled?node-id=21-1394&starting-point-node-id=6%3A121&t=WA3t4LassywoRLVk-1">Lihat proyek</a>
+            </div>
+          </article>
+
+          <article class="work">
+            <img src="gambar/brosur.jpeg" alt="Deskripsi proyek">
+            <div class="work__info">
+              <h3>Rumah impian</h3>
+              <p>Desain marketplace rumah dan tampilan login .</p>
+              <ul class="tags"><li>Figma</li><li>UI/UX</li></ul>
+              <a class="link" href="https://www.figma.com/proto/2RAT4Uw1CHjEqKBxVvHkCr/Resource--1-?node-id=3-109&t=EGCELa3PeszS3wsI-1">Lihat proyek</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERTIFIKAT ===================== -->
+    <section class="section" id="sertifikat">
+      <div class="wrap">
+        <h2>Sertifikat</h2>
+        <p class="section__intro">Bukti pembelajaran dan pencapaian saya.</p>
+
+        <ul class="certs">
+          <li class="cert">
+            <span class="cert__year">2026</span>
+            <div class="cert__main">
+              <h3>Praktik Komputer </h3>
+            </div>
+            <a class="link" href="https://drive.google.com/file/d/1ZKrkmCHiu6aAW9xtZONqoYBYfRM08jKV/view?usp=sharing">Lihat sertifikat</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== KONTAK ===================== -->
+    <section class="contact" id="kontak">
+      <div class="wrap contact__inner">
+        <h2>Mari bekerja sama</h2>
+        <p>Punya proyek, lowongan, atau sekadar ingin berkenalan? Kirim pesan, saya biasanya membalas dalam 1–2 hari.</p>
+        <a class="contact__mail" href="mailto:fathanfadilah213@gmail.com">fathanfadilah213@gmail.com</a>
+
+        <ul class="social">
+          <li><a href="https://linkedin.com/in/fathan-fadilah" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/fathanfadilah" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://instagram.com/radenfathn" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://lynk.id/fathanfadilah" target="_blank" rel="noopener">Lynk.id</a></li>
+          <li><a href="https://tiktok.com/radennnf" target="_blank" rel="noopener">Tiktok</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; 2026 Fathan Fadilah. Dibuat dengan HTML &amp; CSS.</p>
+      <a href="#beranda">Kembali ke atas</a>
+    </div>
+  </footer>
+
+</body>
+</html>
